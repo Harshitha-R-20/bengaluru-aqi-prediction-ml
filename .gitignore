@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# AQI research dataset and report protections
+*.xlsx
+*.xls
+*.db
+*.pkl
+*.joblib
+*.zip
+raw_data/
+private_data/
+Report.pdf
+merged_data_cleaned.csv
+AQI_Test_Predictions.csv
+.env
+.env.*
