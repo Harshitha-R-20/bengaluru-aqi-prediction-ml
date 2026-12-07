@@ -1,0 +1,5 @@
+model,cv_rmse,test_mae,test_rmse,test_r2
+XGBoost,8.457,2.0827,3.9487,0.9758
+Random Forest,9.2537,1.8197,4.0285,0.9748
+Support Vector Regression,13.7974,6.856,7.9708,0.9012
+Linear Regression,16.8598,10.6868,14.6814,0.665
